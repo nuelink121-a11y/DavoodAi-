@@ -1,0 +1,5 @@
+knowledge.db
+models/
+*.pyc
+__pycache__/
+
